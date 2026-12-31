@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin — TripMate Surakarta</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00666D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#00818A',
+        'on-primary-container': '#FFFFFF',
+        'primary-soft': '#E7F3F4',
+        'on-primary-soft': '#00363A',
+        'secondary': '#9D4300',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FD761A',
+        'on-secondary-container': '#341100',
+        'secondary-soft': '#FFEDE6',
+        'on-secondary-soft': '#552100',
+        'tertiary': '#8B4B15',
+        'on-tertiary': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#DCFCE7',
+        'on-success-soft': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FEF3C7',
+        'on-warning-soft': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FFFFFF',
+        'on-background': '#171C1D',
+        'surface': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F8F8',
+        'surface-container': '#EAEFEF',
+        'surface-container-high': '#DFE5E6',
+        'on-surface': '#171C1D',
+        'on-surface-variant': '#3D494A',
+        'outline': '#6D797A',
+        'outline-variant': '#D0DBDC',
+        'inverse-surface': '#171C1D',
+        'inverse-on-surface': '#EDF1F2',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface-container-low font-body text-on-surface antialiased">
+  <div class="min-h-[884px] max-w-[390px] mx-auto bg-surface flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Admin Header -->
+    <header class="sticky top-0 z-20 bg-primary text-on-primary px-page-margin py-gutter-md flex items-center justify-between">
+      <div class="flex flex-col">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-soft">Admin Operasional</span>
+        <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-on-primary">Dashboard TripMate</h1>
+      </div>
+      <a href="/pages/login/code.html" aria-label="Keluar Admin" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-primary-container text-on-primary-container">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">logout</span>
+      </a>
+    </header>
+
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-section">
+      <!-- KPI Grid -->
+      <section class="grid grid-cols-2 gap-gutter-md">
+        <div class="rounded-lg bg-surface border border-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Total Wisatawan</span>
+          <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary tabular-nums">1.248</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">+14% bulan ini</span>
+        </div>
+        <div class="rounded-lg bg-surface border border-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Destinasi Aktif</span>
+          <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary tabular-nums">24</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">5 Wilayah Solo</span>
+        </div>
+        <div class="rounded-lg bg-surface border border-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Trip Terjadwal</span>
+          <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-secondary tabular-nums">86</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">53 Guided • 33 Self</span>
+        </div>
+        <div class="rounded-lg bg-surface border border-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Tour Guide Aktif</span>
+          <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary tabular-nums">14</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">9 Tersedia</span>
+        </div>
+      </section>
+
+      <!-- Quick Management Actions -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Menu Pengelolaan ERP</h2>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <a href="/pages/admin-destinasi/code.html" class="rounded-lg bg-primary-soft border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs hover:border-primary">
+            <span class="material-symbols-outlined text-[24px] text-primary" aria-hidden="true">location_city</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Kelola Destinasi</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Destinasi, Kategori &amp; Wilayah</span>
+          </a>
+          <a href="/pages/admin-guide/code.html" class="rounded-lg bg-secondary-soft border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs hover:border-secondary">
+            <span class="material-symbols-outlined text-[24px] text-secondary" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Kelola Tour Guide</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Wilayah kerja &amp; ketersediaan</span>
+          </a>
+          <a href="/pages/admin-penugasan/code.html" class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs hover:border-primary">
+            <span class="material-symbols-outlined text-[24px] text-primary" aria-hidden="true">assignment_ind</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Penugasan Guide</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Tugaskan atau ganti guide</span>
+          </a>
+          <a href="/pages/admin-pesan/code.html" class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs hover:border-primary">
+            <span class="material-symbols-outlined text-[24px] text-primary" aria-hidden="true">support_agent</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Pesan &amp; Tiket</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Balas keluhan &amp; selesai</span>
+          </a>
+          <a href="/pages/admin-verifikasi/code.html" class="rounded-lg bg-warning-soft border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs hover:border-warning">
+            <span class="material-symbols-outlined text-[24px] text-warning" aria-hidden="true">verified</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Verifikasi Bayar</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Cek bukti, Terima / Tolak</span>
+          </a>
+          <a href="/pages/admin-pencairan/code.html" class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs hover:border-primary">
+            <span class="material-symbols-outlined text-[24px] text-primary" aria-hidden="true">account_balance_wallet</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Pencairan Dana</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Cairkan honor guide selesai</span>
+          </a>
+          <a href="/pages/admin-ulasan/code.html" class="col-span-2 rounded-lg bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between hover:border-primary">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[24px] text-primary" aria-hidden="true">rate_review</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Kelola Ulasan</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Lihat &amp; sembunyikan ulasan tidak pantas</span>
+              </div>
+            </div>
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-warning-soft text-on-warning-soft font-label text-label-sm">1 Dilaporkan</span>
+          </a>
+          <a href="/pages/admin-pendapatan/code.html" class="col-span-2 rounded-lg bg-success-soft border border-outline-variant p-gutter-md flex items-center justify-between hover:border-success">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[24px] text-success" aria-hidden="true">payments</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-success-soft">Pendapatan Platform</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-success-soft">Komisi 10%, Premium &amp; Promosi</span>
+              </div>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-success-soft tabular-nums">Rp 5,6 Jt</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Recent Assignments Monitoring -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Penugasan Terbaru</h2>
+          <a href="/pages/admin-laporan/code.html" data-design-text-token="label-md" class="font-label text-label-md text-primary">Lihat Laporan</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between">
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Wisata Heritage Solo</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Guide: Bima Prasetyo • Pasar Kliwon</span>
+            </div>
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-success-soft text-on-success-soft font-label text-label-sm">Diterima</span>
+          </div>
+          <div class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between">
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Jelajah Batik Laweyan</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Guide: Sari Wulandari • Laweyan</span>
+            </div>
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-warning-soft text-on-warning-soft font-label text-label-sm">Berjalan</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Admin Bottom Navigation (Shared Shell) -->
+    <nav aria-label="Navigasi Admin" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-surface border-t border-outline-variant px-gutter-sm py-gutter-sm grid grid-cols-4">
+      <a href="/pages/admin-dashboard/code.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs text-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dashboard</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Dashboard</span>
+      </a>
+      <a href="/pages/admin-destinasi/code.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">location_on</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Destinasi</span>
+      </a>
+      <a href="/pages/admin-guide/code.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">badge</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Tour Guide</span>
+      </a>
+      <a href="/pages/admin-laporan/code.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bar_chart</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Laporan</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>

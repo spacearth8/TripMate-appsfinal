@@ -1,0 +1,343 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Destinasi — TripMate Surakarta</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00666D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#00818A',
+        'on-primary-container': '#FFFFFF',
+        'primary-soft': '#E7F3F4',
+        'on-primary-soft': '#00363A',
+        'secondary': '#9D4300',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FD761A',
+        'on-secondary-container': '#341100',
+        'secondary-soft': '#FFEDE6',
+        'on-secondary-soft': '#552100',
+        'tertiary': '#8B4B15',
+        'on-tertiary': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#DCFCE7',
+        'on-success-soft': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FEF3C7',
+        'on-warning-soft': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FFFFFF',
+        'on-background': '#171C1D',
+        'surface': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F8F8',
+        'surface-container': '#EAEFEF',
+        'surface-container-high': '#DFE5E6',
+        'on-surface': '#171C1D',
+        'on-surface-variant': '#3D494A',
+        'outline': '#6D797A',
+        'outline-variant': '#D0DBDC',
+        'inverse-surface': '#171C1D',
+        'inverse-on-surface': '#EDF1F2',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface-container-low font-body text-on-surface antialiased">
+  <div class="min-h-[884px] max-w-[390px] mx-auto bg-surface flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Header -->
+    <header class="sticky top-0 z-20 bg-surface border-b border-outline-variant px-page-margin py-gutter-md flex items-center justify-between">
+      <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Explore Destinasi</h1>
+      <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-primary-soft text-on-primary-soft font-label text-label-sm">11 Destinasi</span>
+    </header>
+
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Search -->
+      <div class="relative flex items-center">
+        <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-primary absolute left-3 pointer-events-none">search</span>
+        <input id="explore-search" type="search" oninput="filterDestinations()" placeholder="Cari nama destinasi atau wilayah..." class="w-full rounded-md border border-outline-variant bg-surface-container-low pl-10 pr-gutter-lg py-gutter-md font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20 focus:bg-surface">
+      </div>
+
+      <!-- Category Filter Chips -->
+      <div class="flex gap-gutter-sm overflow-x-auto pb-gutter-xs" role="group" aria-label="Filter Kategori">
+        <button type="button" onclick="setCategory(&#39;Semua&#39;, this)" class="cat-chip shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md">
+          <span data-design-text-token="label-md">Semua</span>
+        </button>
+        <button type="button" onclick="setCategory(&#39;Sejarah &amp; Budaya&#39;, this)" class="cat-chip shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-md">
+          <span data-design-text-token="label-md">Sejarah &amp; Budaya</span>
+        </button>
+        <button type="button" onclick="setCategory(&#39;Belanja &amp; Batik&#39;, this)" class="cat-chip shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-md">
+          <span data-design-text-token="label-md">Belanja &amp; Batik</span>
+        </button>
+        <button type="button" onclick="setCategory(&#39;Kuliner&#39;, this)" class="cat-chip shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-md">
+          <span data-design-text-token="label-md">Kuliner</span>
+        </button>
+        <button type="button" onclick="setCategory(&#39;Taman &amp; Rekreasi&#39;, this)" class="cat-chip shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-md">
+          <span data-design-text-token="label-md">Taman &amp; Rekreasi</span>
+        </button>
+        <button type="button" onclick="setCategory(&#39;Musik&#39;, this)" class="cat-chip shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-md">
+          <span data-design-text-token="label-md">Musik</span>
+        </button>
+      </div>
+
+      <!-- Region & Sort Filters -->
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <select id="region-filter" aria-label="Filter Wilayah" onchange="filterDestinations()" class="rounded-md border border-outline-variant bg-surface-container-low px-gutter-sm py-gutter-sm font-body text-body-sm text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">
+          <option value="Semua">Semua Wilayah</option>
+          <option value="Pasar Kliwon">Pasar Kliwon</option>
+          <option value="Banjarsari">Banjarsari</option>
+          <option value="Laweyan">Laweyan</option>
+          <option value="Jebres">Jebres</option>
+        </select>
+        <select id="sort-filter" aria-label="Urutkan Destinasi" onchange="filterDestinations()" class="rounded-md border border-outline-variant bg-surface-container-low px-gutter-sm py-gutter-sm font-body text-body-sm text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">
+          <option value="default">Urutkan: Rekomendasi</option>
+          <option value="rating">Rating Tertinggi</option>
+        </select>
+      </div>
+
+      <!-- Destination Cards List -->
+      <div id="dest-list" class="flex flex-col gap-gutter-md">
+        <a href="/pages/detail/code.html" data-cat="Sejarah &amp; Budaya" data-region="Pasar Kliwon" data-name="Keraton Surakarta Hadiningrat" data-rating="4.8" data-order="1" class="dest-card rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm hover:border-primary transition-colors flex flex-col">
+          <img src="images/image_1.png" alt="Keraton Surakarta Hadiningrat" class="w-full h-36 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-primary-soft text-on-primary-soft font-label text-label-sm">Sejarah &amp; Budaya</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">Rp 15.000</span>
+            </div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Keraton Surakarta Hadiningrat</h2>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Pasar Kliwon • Museum kerajaan Jawa</p>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface flex items-center gap-1 shrink-0 tabular-nums">
+                <span class="material-symbols-outlined text-[15px] text-secondary-container" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                4,8 <span class="text-on-surface-variant">(124)</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="/pages/detail/code.html" data-cat="Sejarah &amp; Budaya" data-region="Banjarsari" data-name="Pura Mangkunegaran" data-rating="4.9" data-order="2" class="dest-card rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm hover:border-primary transition-colors flex flex-col">
+          <img src="images/image_2.png" alt="Pura Mangkunegaran" class="w-full h-36 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-primary-soft text-on-primary-soft font-label text-label-sm">Sejarah &amp; Budaya</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">Rp 20.000</span>
+            </div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Pura Mangkunegaran</h2>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Banjarsari • Istana &amp; pendopo megah</p>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface flex items-center gap-1 shrink-0 tabular-nums">
+                <span class="material-symbols-outlined text-[15px] text-secondary-container" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                4,9 <span class="text-on-surface-variant">(98)</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="/pages/detail/code.html" data-cat="Belanja &amp; Batik" data-region="Laweyan" data-name="Kampung Batik Laweyan" data-rating="4.7" data-order="3" class="dest-card rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm hover:border-primary transition-colors flex flex-col">
+          <img src="images/image_3.png" alt="Kampung Batik Laweyan" class="w-full h-36 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-soft text-on-secondary-soft font-label text-label-sm">Belanja &amp; Batik</span>
+                <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-warning-soft text-on-warning-soft font-label text-label-sm">Promosi</span>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">Gratis</span>
+            </div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Kampung Batik Laweyan</h2>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Laweyan • Sentra batik tulis klasik</p>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface flex items-center gap-1 shrink-0 tabular-nums">
+                <span class="material-symbols-outlined text-[15px] text-secondary-container" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                4,7 <span class="text-on-surface-variant">(89)</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="/pages/detail/code.html" data-cat="Kuliner" data-region="Jebres" data-name="Pasar Gede Hardjonagoro" data-rating="4.6" data-order="4" class="dest-card rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm hover:border-primary transition-colors flex flex-col">
+          <img src="images/image_4.png" alt="Pasar Gede Hardjonagoro" class="w-full h-36 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-primary-soft text-on-primary-soft font-label text-label-sm">Kuliner</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">Rp 25.000</span>
+            </div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Pasar Gede Hardjonagoro</h2>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Jebres • Surga kuliner khas Solo</p>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface flex items-center gap-1 shrink-0 tabular-nums">
+                <span class="material-symbols-outlined text-[15px] text-secondary-container" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                4,6 <span class="text-on-surface-variant">(210)</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="/pages/detail/code.html" data-cat="Taman &amp; Rekreasi" data-region="Banjarsari" data-name="Taman Balekambang" data-rating="4.5" data-order="5" class="dest-card rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm hover:border-primary transition-colors flex flex-col">
+          <img src="images/image_5.png" alt="Taman Balekambang" class="w-full h-36 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-success-soft text-on-success-soft font-label text-label-sm">Taman &amp; Rekreasi</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">Rp 5.000</span>
+            </div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Taman Balekambang</h2>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Banjarsari • Ruang hijau &amp; seni</p>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface flex items-center gap-1 shrink-0 tabular-nums">
+                <span class="material-symbols-outlined text-[15px] text-secondary-container" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                4,5 <span class="text-on-surface-variant">(64)</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="/pages/detail/code.html" data-cat="Musik" data-region="Laweyan" data-name="Lokananta Bloc" data-rating="0" data-order="6" class="dest-card rounded-lg bg-surface border border-outline-variant overflow-hidden shadow-sm hover:border-primary transition-colors flex flex-col">
+          <img src="images/image_6.png" alt="Lokananta Bloc" class="w-full h-36 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-primary-soft text-on-primary-soft font-label text-label-sm">Musik</span>
+                <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-warning-soft text-on-warning-soft font-label text-label-sm">Promosi</span>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">Rp 25.000</span>
+            </div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Lokananta Bloc</h2>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Laweyan • Studio rekaman &amp; kreatif</p>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant shrink-0">Belum ada rating</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </main>
+
+    <!-- Tourist Bottom Navigation (Shared Shell) -->
+    <nav aria-label="Navigasi Wisatawan" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-surface border-t border-outline-variant px-gutter-sm py-gutter-sm grid grid-cols-5">
+      <a href="/pages/beranda/code.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Beranda</span>
+      </a>
+      <a href="/pages/explore/code.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs text-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">explore</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Explore</span>
+      </a>
+      <a href="/pages/planner/code.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">route</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Planner</span>
+      </a>
+      <a href="/pages/my-trips/code.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">luggage</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">My Trips</span>
+      </a>
+      <a href="/pages/profil/code.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Profil</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    let activeCategory = 'Semua';
+    function setCategory(cat, btn) {
+      activeCategory = cat;
+      document.querySelectorAll('.cat-chip').forEach(c => {
+        c.className = 'cat-chip shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-md';
+      });
+      btn.className = 'cat-chip shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md';
+      filterDestinations();
+    }
+    function filterDestinations() {
+      const query = document.getElementById('explore-search').value.toLowerCase();
+      const region = document.getElementById('region-filter').value;
+      const sort = document.getElementById('sort-filter').value;
+      const list = document.getElementById('dest-list');
+      const cards = Array.from(list.querySelectorAll('.dest-card'));
+      cards.sort((a, b) => {
+        if (sort === 'rating') {
+          return parseFloat(b.dataset.rating) - parseFloat(a.dataset.rating);
+        }
+        return parseInt(a.dataset.order, 10) - parseInt(b.dataset.order, 10);
+      });
+      cards.forEach(card => {
+        const matchCat = activeCategory === 'Semua' || card.dataset.cat === activeCategory;
+        const matchRegion = region === 'Semua' || card.dataset.region === region;
+        const matchQuery = !query || card.dataset.name.toLowerCase().includes(query) || card.dataset.region.toLowerCase().includes(query);
+        card.hidden = !(matchCat && matchRegion && matchQuery);
+        list.appendChild(card);
+      });
+    }
+  </script>
+
+
+</body></html>

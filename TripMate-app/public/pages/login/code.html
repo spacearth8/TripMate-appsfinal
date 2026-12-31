@@ -1,0 +1,230 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk &amp; Daftar — TripMate Surakarta</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00666D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#00818A',
+        'on-primary-container': '#FFFFFF',
+        'primary-soft': '#E7F3F4',
+        'on-primary-soft': '#00363A',
+        'secondary': '#9D4300',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FD761A',
+        'on-secondary-container': '#341100',
+        'secondary-soft': '#FFEDE6',
+        'on-secondary-soft': '#552100',
+        'tertiary': '#8B4B15',
+        'on-tertiary': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#DCFCE7',
+        'on-success-soft': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FEF3C7',
+        'on-warning-soft': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FFFFFF',
+        'on-background': '#171C1D',
+        'surface': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F8F8',
+        'surface-container': '#EAEFEF',
+        'surface-container-high': '#DFE5E6',
+        'on-surface': '#171C1D',
+        'on-surface-variant': '#3D494A',
+        'outline': '#6D797A',
+        'outline-variant': '#D0DBDC',
+        'inverse-surface': '#171C1D',
+        'inverse-on-surface': '#EDF1F2',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface-container-low font-body text-on-surface antialiased">
+  <div class="min-h-[884px] max-w-[390px] mx-auto bg-surface flex flex-col justify-between px-page-margin py-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <main class="flex flex-col gap-gutter-xl">
+      <!-- Brand Header -->
+      <header class="flex flex-col items-center text-center gap-gutter-sm pt-gutter-md">
+        <div class="w-14 h-14 rounded-lg bg-primary flex items-center justify-center text-on-primary shadow-sm">
+          <span class="material-symbols-outlined text-[30px]" aria-hidden="true">explore</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface">TripMate</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Smart Tourism Planner • Surakarta</p>
+        </div>
+      </header>
+
+      <!-- Auth Mode Toggle -->
+      <div class="grid grid-cols-2 p-gutter-xs rounded-md bg-surface-container-low border border-outline-variant" role="tablist" aria-label="Mode Autentikasi">
+        <button id="tab-login" type="button" role="tab" aria-selected="true" onclick="switchAuthTab('login')" class="py-gutter-sm rounded-sm bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Masuk</span>
+        </button>
+        <button id="tab-register" type="button" role="tab" aria-selected="false" onclick="switchAuthTab('register')" class="py-gutter-sm rounded-sm text-on-surface-variant font-label text-label-lg transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Daftar</span>
+        </button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="panel-login" class="flex flex-col gap-gutter-lg" onsubmit="event.preventDefault();">
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Email</span>
+          <div class="relative flex items-center">
+            <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-outline absolute left-3 pointer-events-none">mail</span>
+            <input type="email" value="nadia.kusuma@email.com" placeholder="nama@email.com" inputmode="email" class="w-full rounded-md border border-outline-variant bg-surface-container-low pl-10 pr-gutter-lg py-gutter-md font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20 focus:bg-surface">
+          </div>
+        </label>
+
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Kata Sandi</span>
+          <div class="relative flex items-center">
+            <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-outline absolute left-3 pointer-events-none">lock</span>
+            <input type="password" value="••••••••" placeholder="Masukkan kata sandi" class="w-full rounded-md border border-outline-variant bg-surface-container-low pl-10 pr-gutter-lg py-gutter-md font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20 focus:bg-surface">
+          </div>
+        </label>
+
+        <div class="flex items-center justify-between">
+          <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+            <input type="checkbox" checked="" class="rounded-sm border-outline-variant text-primary focus:ring-primary">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Ingat saya</span>
+          </label>
+          <a href="#lupa-sandi" data-design-text-token="label-md" class="font-label text-label-md text-primary hover:underline">Lupa kata sandi?</a>
+        </div>
+
+        <a href="/pages/preferensi/code.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-md bg-secondary text-on-secondary font-label text-label-lg shadow-sm hover:opacity-90 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Masuk ke TripMate</span>
+        </a>
+      </form>
+
+      <!-- Register Form -->
+      <form id="panel-register" hidden="" class="flex flex-col gap-gutter-md" onsubmit="event.preventDefault();">
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Nama Lengkap</span>
+          <input type="text" placeholder="Contoh: Nadia Kusuma" class="w-full rounded-md border border-outline-variant bg-surface-container-low px-gutter-lg py-gutter-md font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20 focus:bg-surface">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Email</span>
+          <input type="email" placeholder="nama@email.com" inputmode="email" class="w-full rounded-md border border-outline-variant bg-surface-container-low px-gutter-lg py-gutter-md font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20 focus:bg-surface">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Nomor Telepon</span>
+          <input type="tel" placeholder="0812-3456-7890" inputmode="tel" class="w-full rounded-md border border-outline-variant bg-surface-container-low px-gutter-lg py-gutter-md font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20 focus:bg-surface">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Kata Sandi</span>
+          <input type="password" placeholder="Minimal 8 karakter" class="w-full rounded-md border border-outline-variant bg-surface-container-low px-gutter-lg py-gutter-md font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20 focus:bg-surface">
+        </label>
+        <a href="/pages/preferensi/code.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-md bg-secondary text-on-secondary font-label text-label-lg shadow-sm hover:opacity-90 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Daftar Akun Wisatawan</span>
+        </a>
+      </form>
+
+      <!-- Quick Role Access for Demo -->
+      
+    </main>
+
+    <footer class="pt-gutter-lg text-center">
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-outline">Jelajahi Surakarta lebih mudah bersama TripMate</p>
+    </footer>
+  </div>
+
+  <script>
+    function switchAuthTab(mode) {
+      const loginTab = document.getElementById('tab-login');
+      const regTab = document.getElementById('tab-register');
+      const loginPanel = document.getElementById('panel-login');
+      const regPanel = document.getElementById('panel-register');
+      if (mode === 'login') {
+        loginTab.className = 'py-gutter-sm rounded-sm bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change';
+        regTab.className = 'py-gutter-sm rounded-sm text-on-surface-variant font-label text-label-lg transition-colors duration-state-change';
+        loginTab.setAttribute('aria-selected', 'true');
+        regTab.setAttribute('aria-selected', 'false');
+        loginPanel.hidden = false;
+        regPanel.hidden = true;
+      } else {
+        regTab.className = 'py-gutter-sm rounded-sm bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change';
+        loginTab.className = 'py-gutter-sm rounded-sm text-on-surface-variant font-label text-label-lg transition-colors duration-state-change';
+        regTab.setAttribute('aria-selected', 'true');
+        loginTab.setAttribute('aria-selected', 'false');
+        regPanel.hidden = false;
+        loginPanel.hidden = true;
+      }
+    }
+  </script>
+
+
+</body></html>

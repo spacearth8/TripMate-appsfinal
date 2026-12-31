@@ -1,0 +1,210 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Penugasan Guide Admin — TripMate Surakarta</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00666D',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#00818A',
+        'on-primary-container': '#FFFFFF',
+        'primary-soft': '#E7F3F4',
+        'on-primary-soft': '#00363A',
+        'secondary': '#9D4300',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FD761A',
+        'on-secondary-container': '#341100',
+        'secondary-soft': '#FFEDE6',
+        'on-secondary-soft': '#552100',
+        'tertiary': '#8B4B15',
+        'on-tertiary': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#DCFCE7',
+        'on-success-soft': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FEF3C7',
+        'on-warning-soft': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FFFFFF',
+        'on-background': '#171C1D',
+        'surface': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F8F8',
+        'surface-container': '#EAEFEF',
+        'surface-container-high': '#DFE5E6',
+        'on-surface': '#171C1D',
+        'on-surface-variant': '#3D494A',
+        'outline': '#6D797A',
+        'outline-variant': '#D0DBDC',
+        'inverse-surface': '#171C1D',
+        'inverse-on-surface': '#EDF1F2',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface-container-low font-body text-on-surface antialiased">
+  <div class="min-h-[884px] max-w-[390px] mx-auto bg-surface flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Admin Header -->
+    <header class="sticky top-0 z-20 bg-primary text-on-primary px-page-margin py-gutter-md flex items-center justify-between">
+      <a href="/pages/admin-dashboard/code.html" aria-label="Kembali" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-primary-container text-on-primary-container">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <span data-design-text-token="title-md" class="font-title text-title-md text-on-primary">Penugasan Tour Guide</span>
+      <span class="w-9"></span>
+    </header>
+
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Assignment 1: Need Replace / Assign -->
+      <article class="rounded-lg bg-surface border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">#TRP-2026-085</span>
+          <span id="assign-badge-1" data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-error-container text-on-error-container font-label text-label-sm">Ditolak Guide</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Jelajah Kuliner Pasar Gede</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Wisatawan: Andi Wijaya • 26 Des 2026 • Jebres</p>
+        </div>
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Tugaskan / Ganti Tour Guide</span>
+          <select id="select-guide-1" class="w-full rounded-md border border-outline-variant bg-surface-container-low px-gutter-md py-gutter-sm font-body text-body-sm text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">
+            <option value="Sari Wulandari">Sari Wulandari (Tersedia • Jebres)</option>
+            <option value="Bima Prasetyo">Bima Prasetyo (Tersedia • Pasar Kliwon)</option>
+            <option value="Bagus Santoso">Bagus Santoso (Tersedia • Laweyan)</option>
+          </select>
+        </label>
+        <button type="button" onclick="assignGuide(1)" class="w-full py-gutter-sm px-gutter-lg rounded-md bg-secondary text-on-secondary font-label text-label-md hover:opacity-90">
+          <span data-design-text-token="label-md">Simpan Penugasan</span>
+        </button>
+        <p id="assign-msg-1" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-success">Tour guide baru berhasil ditugaskan.</p>
+      </article>
+
+      <!-- Assignment 2: Active -->
+      <article class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">#TRP-2026-084</span>
+          <span id="assign-badge-2" data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-success-soft text-on-success-soft font-label text-label-sm">Diterima</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Wisata Heritage &amp; Kuliner Solo</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Wisatawan: Nadia Kusuma • 24–25 Des 2026</p>
+        </div>
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Guide Saat Ini</span>
+          <select id="select-guide-2" class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm font-body text-body-sm text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">
+            <option value="Bima Prasetyo" selected>Bima Prasetyo (Pasar Kliwon)</option>
+            <option value="Sari Wulandari">Sari Wulandari (Banjarsari)</option>
+            <option value="Bagus Santoso">Bagus Santoso (Laweyan)</option>
+          </select>
+        </label>
+        <button type="button" onclick="assignGuide(2)" class="w-full py-gutter-sm px-gutter-lg rounded-md bg-primary text-on-primary font-label text-label-md hover:opacity-90">
+          <span data-design-text-token="label-md">Ganti Tour Guide</span>
+        </button>
+        <p id="assign-msg-2" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-success">Penugasan guide berhasil diperbarui.</p>
+      </article>
+    </main>
+
+    <!-- Admin Bottom Navigation (Shared Shell) -->
+    <nav aria-label="Navigasi Admin" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-surface border-t border-outline-variant px-gutter-sm py-gutter-sm grid grid-cols-4">
+      <a href="/pages/admin-dashboard/code.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">dashboard</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Dashboard</span>
+      </a>
+      <a href="/pages/admin-destinasi/code.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">location_on</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Destinasi</span>
+      </a>
+      <a href="/pages/admin-guide/code.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs text-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">badge</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Tour Guide</span>
+      </a>
+      <a href="/pages/admin-laporan/code.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bar_chart</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Laporan</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    function assignGuide(id) {
+      const badge = document.getElementById('assign-badge-' + id);
+      badge.textContent = 'Ditugaskan';
+      badge.className = 'px-gutter-sm py-gutter-xs rounded-full bg-primary-soft text-on-primary-soft font-label text-label-sm';
+      document.getElementById('assign-msg-' + id).hidden = false;
+    }
+  </script>
+
+
+</body></html>
